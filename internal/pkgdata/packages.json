@@ -126,6 +126,13 @@
     "category": "Artificial Intelligence"
   },
   {
+    "name": "genieacs-mcp",
+    "import": "github.com/GeiserX/genieacs-mcp",
+    "url": "https://github.com/GeiserX/genieacs-mcp",
+    "description": "MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS.",
+    "category": "Artificial Intelligence"
+  },
+  {
     "name": "Genkit",
     "import": "github.com/firebase/genkit",
     "url": "https://github.com/firebase/genkit",
@@ -7724,7 +7731,7 @@
     "name": "go-webp",
     "import": "github.com/kolesa-team/go-webp",
     "url": "https://github.com/kolesa-team/go-webp",
-    "description": "Library for encode and decode webp pictures, using libwebp.",
+    "description": "Pure Go WebP encoder and decoder (lossy, lossless, alpha) with SIMD for amd64 and arm64.",
     "category": "Images"
   },
   {
@@ -8397,6 +8404,13 @@
     "import": "github.com/Qntfy/kazaam",
     "url": "https://github.com/Qntfy/kazaam",
     "description": "API for arbitrary transformation of JSON documents.",
+    "category": "JSON"
+  },
+  {
+    "name": "llmjsonrepair",
+    "import": "github.com/qdxiao/llmjsonrepair",
+    "url": "https://github.com/qdxiao/llmjsonrepair",
+    "description": "Repairs malformed or truncated JSON from large language models.",
     "category": "JSON"
   },
   {
