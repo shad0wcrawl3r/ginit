@@ -5922,6 +5922,13 @@
     "category": "File Handling"
   },
   {
+    "name": "go-ignore",
+    "import": "github.com/Sriram-PR/go-ignore",
+    "url": "https://github.com/Sriram-PR/go-ignore",
+    "description": "Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore.",
+    "category": "File Handling"
+  },
+  {
     "name": "go-wkhtmltopdf",
     "import": "github.com/SebastiaanKlippert/go-wkhtmltopdf",
     "url": "https://github.com/SebastiaanKlippert/go-wkhtmltopdf",
@@ -16380,6 +16387,13 @@
     "category": "Utilities"
   },
   {
+    "name": "miro-cli",
+    "import": "github.com/olgasafonova/miro-cli",
+    "url": "https://github.com/olgasafonova/miro-cli",
+    "description": "CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search.",
+    "category": "Utilities"
+  },
+  {
     "name": "moldova",
     "import": "github.com/StabbyCutyou/moldova",
     "url": "https://github.com/StabbyCutyou/moldova",
@@ -17637,6 +17651,13 @@
     "import": "github.com/github/go-fault",
     "url": "https://github.com/github/go-fault",
     "description": "Fault injection middleware for Go.",
+    "category": "Web Frameworks"
+  },
+  {
+    "name": "gorl",
+    "import": "github.com/AliRizaAynaci/gorl",
+    "url": "https://github.com/AliRizaAynaci/gorl",
+    "description": "Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.",
     "category": "Web Frameworks"
   },
   {
