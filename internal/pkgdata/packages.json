@@ -6559,6 +6559,13 @@
     "category": "Game Development"
   },
   {
+    "name": "go-sdl3",
+    "import": "github.com/Zyko0/go-sdl3",
+    "url": "https://github.com/Zyko0/go-sdl3",
+    "description": "Go bindings for [SDL3](https://www.libsdl.org/).",
+    "category": "Game Development"
+  },
+  {
     "name": "go3d",
     "import": "github.com/ungerik/go3d",
     "url": "https://github.com/ungerik/go3d",
