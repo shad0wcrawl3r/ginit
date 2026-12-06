@@ -2296,6 +2296,13 @@
     "category": "Continuous Integration"
   },
   {
+    "name": "gh-observer",
+    "import": "github.com/fini-net/gh-observer",
+    "url": "https://github.com/fini-net/gh-observer",
+    "description": "Terminal watcher for GitHub PR checks and Actions runs that shows queue latency, runtimes, and ETAs from job history.",
+    "category": "Continuous Integration"
+  },
+  {
     "name": "go-beautiful-html-coverage",
     "import": "github.com/gha-common/go-beautiful-html-coverage",
     "url": "https://github.com/gha-common/go-beautiful-html-coverage",
