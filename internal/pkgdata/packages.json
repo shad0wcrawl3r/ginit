@@ -7476,6 +7476,13 @@
     "category": "GUI"
   },
   {
+    "name": "ImmyGo",
+    "import": "github.com/amken3d/immygo",
+    "url": "https://github.com/amken3d/immygo",
+    "description": "Declarative GUI framework built on Gio, for desktop apps and the web as WebAssembly.",
+    "category": "GUI"
+  },
+  {
     "name": "proton",
     "import": "github.com/CzaxStudio/proton",
     "url": "https://github.com/CzaxStudio/proton",
