@@ -17556,6 +17556,13 @@
     "category": "Web Frameworks"
   },
   {
+    "name": "Lemmego",
+    "import": "github.com/lemmego/lemmego",
+    "url": "https://github.com/lemmego/lemmego",
+    "description": "Full-stack web framework with router, ORM, migrations, auth, queues, mail and Inertia support.",
+    "category": "Web Frameworks"
+  },
+  {
     "name": "Lit",
     "import": "github.com/jvcoutinho/lit",
     "url": "https://github.com/jvcoutinho/lit",
