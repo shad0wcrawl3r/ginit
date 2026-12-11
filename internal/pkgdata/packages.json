@@ -13545,6 +13545,13 @@
     "category": "Testing"
   },
   {
+    "name": "atago",
+    "import": "github.com/nao1215/atago",
+    "url": "https://github.com/nao1215/atago",
+    "description": "Test CLI behavior from YAML specs: exit codes, output, generated files, snapshots, and interactive terminals (PTY/TUI).",
+    "category": "Testing"
+  },
+  {
     "name": "axiom",
     "import": "github.com/Nikita-Filonov/axiom",
     "url": "https://github.com/Nikita-Filonov/axiom",
