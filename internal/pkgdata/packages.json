@@ -11424,6 +11424,13 @@
     "category": "Networking"
   },
   {
+    "name": "maws",
+    "import": "github.com/null-enjoyer/maws",
+    "url": "https://github.com/null-enjoyer/maws",
+    "description": "High-performance, low-memory WebSockets in pure Go, with native epoll support, net/http integration and permessage-deflate.",
+    "category": "Networking"
+  },
+  {
     "name": "mdns",
     "import": "github.com/hashicorp/mdns",
     "url": "https://github.com/hashicorp/mdns",
@@ -18491,6 +18498,13 @@
     "import": "github.com/surullabs/lint",
     "url": "https://github.com/surullabs/lint",
     "description": "Run linters as part of go test.",
+    "category": "Code Analysis"
+  },
+  {
+    "name": "open-code-review",
+    "import": "github.com/alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents.",
     "category": "Code Analysis"
   },
   {
