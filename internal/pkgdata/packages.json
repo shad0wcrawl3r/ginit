@@ -1015,13 +1015,6 @@
     "category": "Build Automation"
   },
   {
-    "name": "gob",
-    "import": "github.com/kcmvp/gob",
-    "url": "https://github.com/kcmvp/gob",
-    "description": "[Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) like build tool for Go projects.",
-    "category": "Build Automation"
-  },
-  {
     "name": "goyek",
     "import": "github.com/goyek/goyek",
     "url": "https://github.com/goyek/goyek",
@@ -11263,6 +11256,13 @@
     "category": "Networking"
   },
   {
+    "name": "go-routeros",
+    "import": "github.com/Cepat-Kilat-Teknologi/go-routeros",
+    "url": "https://github.com/Cepat-Kilat-Teknologi/go-routeros",
+    "description": "Client for the MikroTik RouterOS REST API and API protocol.",
+    "category": "Networking"
+  },
+  {
     "name": "go-socket.io",
     "import": "github.com/sshaplygin/go-socket.io",
     "url": "https://github.com/sshaplygin/go-socket.io",
@@ -18232,6 +18232,13 @@
     "import": "github.com/noneback/go-taskflow",
     "url": "https://github.com/noneback/go-taskflow",
     "description": "A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler.",
+    "category": "Workflow Frameworks"
+  },
+  {
+    "name": "go-workflow",
+    "import": "github.com/Azure/go-workflow",
+    "url": "https://github.com/Azure/go-workflow",
+    "description": "Library to organize steps with dependencies into a DAG and run them concurrently, with per-step retry, timeout and callbacks.",
     "category": "Workflow Frameworks"
   },
   {
