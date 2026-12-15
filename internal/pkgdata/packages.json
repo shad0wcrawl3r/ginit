@@ -126,6 +126,13 @@
     "category": "Artificial Intelligence"
   },
   {
+    "name": "deja-vu",
+    "import": "github.com/vshulcz/deja-vu",
+    "url": "https://github.com/vshulcz/deja-vu",
+    "description": "Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search.",
+    "category": "Artificial Intelligence"
+  },
+  {
     "name": "genieacs-mcp",
     "import": "github.com/GeiserX/genieacs-mcp",
     "url": "https://github.com/GeiserX/genieacs-mcp",
@@ -2272,6 +2279,13 @@
     "import": "github.com/ovh/cds",
     "url": "https://github.com/ovh/cds",
     "description": "Enterprise-Grade CI/CD and DevOps Automation Open Source Platform.",
+    "category": "Continuous Integration"
+  },
+  {
+    "name": "coverlint",
+    "import": "github.com/evansims/coverlint",
+    "url": "https://github.com/evansims/coverlint",
+    "description": "GitHub Action that enforces coverage thresholds for Go, LCOV, Cobertura, Clover, and JaCoCo reports without an external service.",
     "category": "Continuous Integration"
   },
   {
@@ -13129,6 +13143,13 @@
     "import": "github.com/elithrar/simple-scrypt",
     "url": "https://github.com/elithrar/simple-scrypt",
     "description": "Scrypt package with a simple, obvious API and automatic cost calibration built-in.",
+    "category": "Security"
+  },
+  {
+    "name": "skret",
+    "import": "github.com/n24q02m/skret",
+    "url": "https://github.com/n24q02m/skret",
+    "description": "Secrets CLI wrapping cloud KMS and parameter stores without self-hosted servers.",
     "category": "Security"
   },
   {
