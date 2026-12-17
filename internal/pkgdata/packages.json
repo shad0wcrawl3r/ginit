@@ -3759,6 +3759,13 @@
     "category": "Database"
   },
   {
+    "name": "olympian",
+    "import": "github.com/ichtrojan/olympian",
+    "url": "https://github.com/ichtrojan/olympian",
+    "description": "Database migration library with a fluent schema builder for PostgreSQL, MySQL and SQLite.",
+    "category": "Database"
+  },
+  {
     "name": "schema",
     "import": "github.com/adlio/schema",
     "url": "https://github.com/adlio/schema",
@@ -7445,13 +7452,6 @@
     "import": "github.com/sciter-sdk/go-sciter",
     "url": "https://github.com/sciter-sdk/go-sciter",
     "description": "Go bindings for Sciter: the Embeddable HTML/CSS/script engine for modern desktop UI development. Cross platform.",
-    "category": "GUI"
-  },
-  {
-    "name": "Goey",
-    "import": "bitbucket.org/rj/goey",
-    "url": "https://bitbucket.org/rj/goey/src/master/",
-    "description": "Cross platform UI toolkit aggregator for Windows / Linux / Mac. GTK, Cocoa, Windows API",
     "category": "GUI"
   },
   {
