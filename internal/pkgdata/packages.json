@@ -6580,13 +6580,6 @@
     "category": "Game Development"
   },
   {
-    "name": "go-astar",
-    "import": "github.com/beefsack/go-astar",
-    "url": "https://github.com/beefsack/go-astar",
-    "description": "Go implementation of the A\\* path finding algorithm.",
-    "category": "Game Development"
-  },
-  {
     "name": "go-sdl2",
     "import": "github.com/veandco/go-sdl2",
     "url": "https://github.com/veandco/go-sdl2",
@@ -9730,6 +9723,13 @@
     "category": "Messaging"
   },
   {
+    "name": "river",
+    "import": "github.com/riverqueue/river",
+    "url": "https://github.com/riverqueue/river",
+    "description": "Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI.",
+    "category": "Messaging"
+  },
+  {
     "name": "rmqconn",
     "import": "github.com/sbabiv/rmqconn",
     "url": "https://github.com/sbabiv/rmqconn",
@@ -11099,6 +11099,13 @@
     "import": "github.com/mosajjal/dnsmonster",
     "url": "https://github.com/mosajjal/dnsmonster",
     "description": "Passive DNS Capture/Monitoring Framework.",
+    "category": "Networking"
+  },
+  {
+    "name": "domain-scanner",
+    "import": "github.com/xuemian168/domain-scanner",
+    "url": "https://github.com/xuemian168/domain-scanner",
+    "description": "Bulk domain availability checker that queries registries over RDAP, with DNS and WHOIS fallbacks, from the command line or a local web UI.",
     "category": "Networking"
   },
   {
@@ -12708,7 +12715,7 @@
     "name": "argon2-hashing",
     "import": "github.com/andskur/argon2-hashing",
     "url": "https://github.com/andskur/argon2-hashing",
-    "description": "light wrapper around Go's argon2 package that closely mirrors with Go's standard library Bcrypt and simple-scrypt package.",
+    "description": "Argon2id password hashing with PHC strings, bcrypt migration, pepper support and a CLI.",
     "category": "Security"
   },
   {
@@ -12870,6 +12877,13 @@
     "import": "github.com/gmrtd/gmrtd",
     "url": "https://github.com/gmrtd/gmrtd",
     "description": "Library for reading and verifying ePassports and ID cards (ICAO Doc 9303) over NFC, including PACE/BAC access control and passive, active and chip authentication.",
+    "category": "Security"
+  },
+  {
+    "name": "gmsm",
+    "import": "github.com/emmansun/gmsm",
+    "url": "https://github.com/emmansun/gmsm",
+    "description": "Go cryptography library implementing ShangMi standards and post-quantum cryptography.",
     "category": "Security"
   },
   {
