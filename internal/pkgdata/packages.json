@@ -2289,13 +2289,6 @@
     "category": "Continuous Integration"
   },
   {
-    "name": "dot",
-    "import": "github.com/opnlabs/dot",
-    "url": "https://github.com/opnlabs/dot",
-    "description": "A minimal, local first continuous integration system that uses Docker to run jobs concurrently in stages.",
-    "category": "Continuous Integration"
-  },
-  {
     "name": "drone",
     "import": "github.com/drone/drone",
     "url": "https://github.com/drone/drone",
@@ -3882,6 +3875,13 @@
     "import": "github.com/ajitpratap0/GoSQLX",
     "url": "https://github.com/ajitpratap0/GoSQLX",
     "description": "High-performance SQL parser, formatter, linter, and security scanner with multi-dialect support and WASM playground.",
+    "category": "Database"
+  },
+  {
+    "name": "haystak-tds-spi",
+    "import": "github.com/RSKGroup/haystak-tds-spi",
+    "url": "https://github.com/RSKGroup/haystak-tds-spi",
+    "description": "TDS (SQL Server wire protocol) gateway that puts a SQL Server face on MongoDB, Elasticsearch, and other non-SQL stores, so unmodified SQL Server clients can query them directly.",
     "category": "Database"
   },
   {
