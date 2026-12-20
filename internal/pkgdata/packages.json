@@ -1134,6 +1134,13 @@
     "category": "Command Line"
   },
   {
+    "name": "drako",
+    "import": "github.com/lucky7xz/drako",
+    "url": "https://github.com/lucky7xz/drako",
+    "description": "Build keyboard-driven console UIs from TOML profiles: a grid of shell commands, TUIs and scripts, run with the arrow keys and Enter.",
+    "category": "Command Line"
+  },
+  {
     "name": "eyez",
     "import": "github.com/tech-thinker/eyez",
     "url": "https://github.com/tech-thinker/eyez",
@@ -3881,7 +3888,7 @@
     "name": "haystak-tds-spi",
     "import": "github.com/RSKGroup/haystak-tds-spi",
     "url": "https://github.com/RSKGroup/haystak-tds-spi",
-    "description": "TDS (SQL Server wire protocol) gateway that puts a SQL Server face on MongoDB, Elasticsearch, and other non-SQL stores, so unmodified SQL Server clients can query them directly.",
+    "description": "TDS gateway that lets SQL Server clients query MongoDB, Elasticsearch and other non-SQL stores.",
     "category": "Database"
   },
   {
@@ -11316,6 +11323,13 @@
     "import": "github.com/saromanov/godownload",
     "url": "https://github.com/saromanov/godownload",
     "description": "Resumable, multi-segment download manager with checksum verification, mirrors and HuggingFace model support.",
+    "category": "Networking"
+  },
+  {
+    "name": "goipp",
+    "import": "github.com/OpenPrinting/goipp",
+    "url": "https://github.com/OpenPrinting/goipp",
+    "description": "Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010).",
     "category": "Networking"
   },
   {
