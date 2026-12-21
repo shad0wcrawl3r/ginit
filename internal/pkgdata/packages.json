@@ -2424,7 +2424,7 @@
   {
     "name": "CloudQuery",
     "import": "github.com/cloudquery/cloudquery",
-    "url": "http://github.com/cloudquery/cloudquery",
+    "url": "https://github.com/cloudquery/cloudquery",
     "description": "A high-performance ELT data integration framework with pluggable architecture.",
     "category": "Data Integration Frameworks"
   },
@@ -2998,7 +2998,7 @@
   {
     "name": "hashsplit",
     "import": "github.com/bobg/hashsplit",
-    "url": "http://github.com/bobg/hashsplit",
+    "url": "https://github.com/bobg/hashsplit",
     "description": "Split byte streams into chunks, and arrange chunks into trees, with boundaries determined by content, not position.",
     "category": "Data Structures and Algorithms"
   },
@@ -4608,7 +4608,7 @@
   {
     "name": "rueidis",
     "import": "github.com/rueian/rueidis",
-    "url": "http://github.com/rueian/rueidis",
+    "url": "https://github.com/rueian/rueidis",
     "description": "Fast Redis RESP3 client with auto pipelining and server-assisted client side caching.",
     "category": "Database Drivers"
   },
@@ -9851,7 +9851,7 @@
   {
     "name": "boot-go",
     "import": "github.com/boot-go/boot",
-    "url": "http://github.com/boot-go/boot",
+    "url": "https://github.com/boot-go/boot",
     "description": "Component-based development with dependency injection using reflections for Go developers.",
     "category": "Miscellaneous"
   },
@@ -13785,7 +13785,7 @@
   {
     "name": "go-snaps",
     "import": "github.com/gkampitakis/go-snaps",
-    "url": "http://github.com/gkampitakis/go-snaps",
+    "url": "https://github.com/gkampitakis/go-snaps",
     "description": "Jest-like snapshot testing in Golang.",
     "category": "Testing"
   },
