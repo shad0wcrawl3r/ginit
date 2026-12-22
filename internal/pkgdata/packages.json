@@ -9891,13 +9891,6 @@
     "category": "Miscellaneous"
   },
   {
-    "name": "floatdrop/di",
-    "import": "github.com/floatdrop/di",
-    "url": "https://github.com/floatdrop/di",
-    "description": "Dependency injection container built on generic methods, with child scopes, lifecycle hooks and graph validation before anything is built.",
-    "category": "Miscellaneous"
-  },
-  {
     "name": "fx",
     "import": "github.com/uber-go/fx",
     "url": "https://github.com/uber-go/fx",
@@ -17546,6 +17539,13 @@
     "import": "github.com/goadesign/goa",
     "url": "https://github.com/goadesign/goa",
     "description": "Goa provides a holistic approach for developing remote APIs and microservices in Go.",
+    "category": "Web Frameworks"
+  },
+  {
+    "name": "GoFastr",
+    "import": "github.com/DonaldMurillo/gofastr",
+    "url": "https://github.com/DonaldMurillo/gofastr",
+    "description": "Full-stack web framework with server-rendered UI, SQLite/Postgres, auth and MCP tools, shipped as a single binary.",
     "category": "Web Frameworks"
   },
   {
