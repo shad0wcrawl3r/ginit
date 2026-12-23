@@ -511,6 +511,13 @@
     "category": "Authentication and Authorization"
   },
   {
+    "name": "clear-wicket",
+    "import": "github.com/itsbrody/clear-wicket",
+    "url": "https://github.com/itsbrody/clear-wicket",
+    "description": "Lightweight passwordless TOTP forward-auth gateway for Traefik.",
+    "category": "Authentication and Authorization"
+  },
+  {
     "name": "cookiestxt",
     "import": "github.com/mengzhuo/cookiestxt",
     "url": "https://github.com/mengzhuo/cookiestxt",
