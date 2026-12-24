@@ -133,6 +133,13 @@
     "category": "Artificial Intelligence"
   },
   {
+    "name": "galdor",
+    "import": "github.com/YasserCR/galdor",
+    "url": "https://github.com/YasserCR/galdor",
+    "description": "Framework for building, orchestrating and observing AI agents.",
+    "category": "Artificial Intelligence"
+  },
+  {
     "name": "genieacs-mcp",
     "import": "github.com/GeiserX/genieacs-mcp",
     "url": "https://github.com/GeiserX/genieacs-mcp",
@@ -249,6 +256,13 @@
     "import": "github.com/mark3labs/mcp-go",
     "url": "https://github.com/mark3labs/mcp-go",
     "description": "Go implementation of the Model Context Protocol for building MCP servers and clients in Go.",
+    "category": "Artificial Intelligence"
+  },
+  {
+    "name": "milk",
+    "import": "github.com/scoutme/milk",
+    "url": "https://github.com/scoutme/milk",
+    "description": "Terminal AI coding assistant that routes prompts between a low-cost primary and a premium escalation agent, keeping sessions, memory and context across model switches.",
     "category": "Artificial Intelligence"
   },
   {
@@ -18498,6 +18512,13 @@
     "import": "github.com/abemedia/gocondense",
     "url": "https://github.com/abemedia/gocondense",
     "description": "A gofmt-compatible formatter that condenses multi-line constructs onto single lines where they fit.",
+    "category": "Code Analysis"
+  },
+  {
+    "name": "gograph",
+    "import": "github.com/ozgurcd/gograph",
+    "url": "https://github.com/ozgurcd/gograph",
+    "description": "Call graph, change impact, test selection and architecture boundary checks for Go repositories.",
     "category": "Code Analysis"
   },
   {
