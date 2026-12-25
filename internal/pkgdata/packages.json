@@ -798,6 +798,13 @@
     "category": "Authentication and Authorization"
   },
   {
+    "name": "bip39-hdwallet",
+    "import": "github.com/kslamph/bip39-hdwallet",
+    "url": "https://github.com/kslamph/bip39-hdwallet",
+    "description": "Go implementations of BIP39 mnemonic codes and BIP32/BIP44 hierarchical deterministic wallets.",
+    "category": "Blockchain"
+  },
+  {
     "name": "cometbft",
     "import": "github.com/cometbft/cometbft",
     "url": "https://github.com/cometbft/cometbft",
