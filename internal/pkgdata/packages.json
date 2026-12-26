@@ -3489,7 +3489,7 @@
     "name": "lynxdb",
     "import": "github.com/lynxbase/lynxdb",
     "url": "https://github.com/lynxbase/lynxdb",
-    "description": "Lightweight columnar log analytics database with a pipe-style query language inspired by SPL.",
+    "description": "S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends.",
     "category": "Database"
   },
   {
