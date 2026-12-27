@@ -5152,6 +5152,13 @@
     "category": "Distributed Systems"
   },
   {
+    "name": "hedge",
+    "import": "github.com/flowerinthenight/hedge",
+    "url": "https://github.com/flowerinthenight/hedge",
+    "description": "Cluster membership management library built on Cloud Spanner and spindle.",
+    "category": "Distributed Systems"
+  },
+  {
     "name": "hprose",
     "import": "github.com/hprose/hprose-golang",
     "url": "https://github.com/hprose/hprose-golang",
@@ -5324,6 +5331,13 @@
     "import": "github.com/ursiform/sleuth",
     "url": "https://github.com/ursiform/sleuth",
     "description": "Library for master-less p2p auto-discovery and RPC between HTTP services (using [ZeroMQ](https://github.com/zeromq/libzmq)).",
+    "category": "Distributed Systems"
+  },
+  {
+    "name": "spindle",
+    "import": "github.com/flowerinthenight/spindle",
+    "url": "https://github.com/flowerinthenight/spindle",
+    "description": "Distributed locking library built on Google Cloud Spanner and TrueTime.",
     "category": "Distributed Systems"
   },
   {
@@ -17833,6 +17847,13 @@
     "import": "github.com/bobg/mid",
     "url": "https://github.com/bobg/mid",
     "description": "Miscellaneous HTTP middleware features: idiomatic error return from handlers; receive/respond with JSON data; request tracing; and more.",
+    "category": "Web Frameworks"
+  },
+  {
+    "name": "rateshield",
+    "import": "github.com/bshome19/rateshield",
+    "url": "https://github.com/bshome19/rateshield",
+    "description": "Rate limiter with in-memory and Redis stores that falls back to per-server limits when Redis is unavailable, with middleware for net/http, Gin, Echo, Fiber and Chi.",
     "category": "Web Frameworks"
   },
   {
