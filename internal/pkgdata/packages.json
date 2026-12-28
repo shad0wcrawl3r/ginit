@@ -14560,6 +14560,13 @@
     "category": "Text Processing"
   },
   {
+    "name": "go-ua-parser",
+    "import": "github.com/motiv8-team/go-ua-parser",
+    "url": "https://github.com/motiv8-team/go-ua-parser",
+    "description": "HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support.",
+    "category": "Text Processing"
+  },
+  {
     "name": "go-vcard",
     "import": "github.com/emersion/go-vcard",
     "url": "https://github.com/emersion/go-vcard",
