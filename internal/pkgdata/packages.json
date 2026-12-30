@@ -3489,7 +3489,7 @@
     "name": "lynxdb",
     "import": "github.com/lynxbase/lynxdb",
     "url": "https://github.com/lynxbase/lynxdb",
-    "description": "S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends.",
+    "description": "S3-native search and columnar analytics database for logs and unstructured data, with SQL and PPL query frontends.",
     "category": "Database"
   },
   {
@@ -3784,6 +3784,13 @@
     "import": "github.com/larapulse/migrator",
     "url": "https://github.com/larapulse/migrator",
     "description": "MySQL database migrator designed to run migrations to your features and manage database schema update with intuitive go code.",
+    "category": "Database"
+  },
+  {
+    "name": "migrator",
+    "import": "github.com/lukaszbudnik/migrator",
+    "url": "https://github.com/lukaszbudnik/migrator",
+    "description": "Database migration tool and Go library for single-schema and multi-tenant (schema-per-tenant) PostgreSQL, MySQL, SQL Server, and MongoDB.",
     "category": "Database"
   },
   {
