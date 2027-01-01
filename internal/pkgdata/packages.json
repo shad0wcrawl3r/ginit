@@ -49,6 +49,13 @@
     "category": "Artificial Intelligence"
   },
   {
+    "name": "agent-manager",
+    "import": "github.com/wainmann/agent-manager",
+    "url": "https://github.com/wainmann/agent-manager",
+    "description": "Terminal app that runs AI coding agent CLIs side by side in persistent tmux sessions, with live status and diff review.",
+    "category": "Artificial Intelligence"
+  },
+  {
     "name": "agent-sdk-go",
     "import": "github.com/agenticenv/agent-sdk-go",
     "url": "https://github.com/agenticenv/agent-sdk-go",
@@ -15096,13 +15103,6 @@
     "import": "github.com/circa10a/go-aws-news",
     "url": "https://github.com/circa10a/go-aws-news",
     "description": "Go application and library to fetch what's new from AWS.",
-    "category": "Third-party APIs"
-  },
-  {
-    "name": "go-chronos",
-    "import": "github.com/axelspringer/go-chronos",
-    "url": "https://github.com/axelspringer/go-chronos",
-    "description": "Go library for interacting with the [Chronos](https://mesos.github.io/chronos/) Job Scheduler",
     "category": "Third-party APIs"
   },
   {
