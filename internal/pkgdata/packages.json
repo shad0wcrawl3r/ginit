@@ -336,6 +336,13 @@
     "category": "Artificial Intelligence"
   },
   {
+    "name": "talon",
+    "import": "github.com/dativo-io/talon",
+    "url": "https://github.com/dativo-io/talon",
+    "description": "Self-hosted control plane that applies one company policy to LLM requests and MCP or HTTP actions, with budgets, PII blocking, human approval, and signed decision records.",
+    "category": "Artificial Intelligence"
+  },
+  {
     "name": "thermal",
     "import": "github.com/jadmadi/thermal",
     "url": "https://github.com/jadmadi/thermal",
@@ -1662,7 +1669,7 @@
     "name": "gozen",
     "import": "github.com/tech-thinker/gozen",
     "url": "https://github.com/tech-thinker/gozen",
-    "description": "gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Higly customizable and easy to add any api layer or worker.",
+    "description": "gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Highly customizable and easy to add any api layer or worker.",
     "category": "Command Line"
   },
   {
@@ -3824,7 +3831,7 @@
   {
     "name": "soda",
     "import": "github.com/gobuffalo/pop",
-    "url": "https://github.com/gobuffalo/pop/tree/master/soda",
+    "url": "https://github.com/gobuffalo/pop/tree/main/soda",
     "description": "Database migration, creation, ORM, etc... for MySQL, PostgreSQL, and SQLite.",
     "category": "Database"
   },
@@ -9412,6 +9419,13 @@
     "import": "github.com/hibiken/asynq",
     "url": "https://github.com/hibiken/asynq",
     "description": "A simple, reliable, and efficient distributed task queue for Go built on top of Redis.",
+    "category": "Messaging"
+  },
+  {
+    "name": "babelqueue-go",
+    "import": "github.com/BabelQueue/babelqueue-go",
+    "url": "https://github.com/BabelQueue/babelqueue-go",
+    "description": "Codec and consumer runtime for a language-neutral JSON queue message envelope shared with PHP, Python, Node.js, Java and .NET.",
     "category": "Messaging"
   },
   {
@@ -15362,6 +15376,13 @@
     "import": "github.com/jsgilmore/gostorm",
     "url": "https://github.com/jsgilmore/gostorm",
     "description": "GoStorm is a Go library that implements the communications protocol required to write Storm spouts and Bolts in Go that communicate with the Storm shells.",
+    "category": "Third-party APIs"
+  },
+  {
+    "name": "gotero",
+    "import": "github.com/aamoghS/gotero",
+    "url": "https://github.com/aamoghS/gotero",
+    "description": "Client for the Zotero Web API v3 and Zotero desktop local API, with a command line tool.",
     "category": "Third-party APIs"
   },
   {
